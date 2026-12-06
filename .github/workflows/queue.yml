@@ -12,7 +12,7 @@ permissions:
 jobs:
   verify:
     name: BoxDuty queue verification
-    runs-on: ${{ github.event_name == 'merge_group' && 'boxduty-2x' || github.event.pull_request.head.repo.full_name == github.repository && 'boxduty-2x' || 'ubuntu-latest' }}
+    runs-on: ${{ github.event_name == 'merge_group' && 'boxduty-4x' || github.event.pull_request.head.repo.full_name == github.repository && 'boxduty-4x' || 'ubuntu-latest' }}
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v7
